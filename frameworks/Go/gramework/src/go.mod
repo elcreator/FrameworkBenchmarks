@@ -1,6 +1,6 @@
 module gramework/src
 
-go 1.24.1
+go 1.25.0
 
 require (
 	github.com/apex/log v1.9.0
@@ -20,7 +20,7 @@ require (
 	github.com/gorilla/css v1.0.1 // indirect
 	github.com/gramework/utils v0.0.0-20190202181041-3c30a162ea26 // indirect
 	github.com/kirillDanshin/go-accept-headers v0.0.0-20130320203746-c78f304b1b09 // indirect
-	github.com/klauspost/compress v1.18.0 // indirect
+	github.com/klauspost/compress v1.20.2 // indirect
 	github.com/mattn/go-colorable v0.1.14 // indirect
 	github.com/mattn/go-isatty v0.0.20 // indirect
 	github.com/microcosm-cc/bluemonday v1.0.27 // indirect
@@ -28,8 +28,8 @@ require (
 	github.com/pquerna/ffjson v0.0.0-20190930134022-aa0246cd15f7 // indirect
 	github.com/valyala/bytebufferpool v1.0.0 // indirect
 	github.com/valyala/fasthttp v1.60.0 // indirect
-	golang.org/x/crypto v0.36.0 // indirect
-	golang.org/x/net v0.38.0 // indirect
-	golang.org/x/sys v0.31.0 // indirect
-	golang.org/x/text v0.23.0 // indirect
+	golang.org/x/crypto v0.52.0 // indirect
+	golang.org/x/net v0.54.0 // indirect
+	golang.org/x/sys v0.45.0 // indirect
+	golang.org/x/text v0.37.0 // indirect
 )
